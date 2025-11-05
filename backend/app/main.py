@@ -1,0 +1,28 @@
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from .database import init_db
+from .routes import auth, events, swaps
+
+# Initialize database - create all tables
+init_db()
+
+app = FastAPI(title="SlotSwapper API")
+
+# CORS middleware
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000"],  # React dev server
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+# Include routers
+app.include_router(auth.router)
+app.include_router(events.router)
+app.include_router(swaps.router)
+
+@app.get("/")
+def root():
+    return {"message": "SlotSwapper API"}
+

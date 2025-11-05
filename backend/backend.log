@@ -1,0 +1,460 @@
+INFO:     Will watch for changes in these directories: ['/Users/akhil/Documents/Nissi Project/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [10767] using WatchFiles
+INFO:     Started server process [10818]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/events.py', 'app/database.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10818]
+INFO:     Started server process [10956]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:65134 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "DELETE /api/events/3 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:65155 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65188 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65188 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65192 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65194 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65188 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65196 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65196 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65270 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65270 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65276 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65276 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65281 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65276 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65281 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65285 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65285 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65286 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65292 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65292 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65296 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65292 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65298 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65296 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65298 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65300 - "OPTIONS /api/swap-request HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65300 - "POST /api/swap-request HTTP/1.1" 201 Created
+INFO:     127.0.0.1:65300 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65302 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65305 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65306 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65305 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65306 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65314 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65314 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65324 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65326 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65326 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65320 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65326 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65324 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "OPTIONS /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "POST /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65342 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65344 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65344 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65350 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65352 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65352 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65350 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65352 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65350 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65435 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65439 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65443 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65451 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65451 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65456 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65467 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65484 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65486 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65486 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65486 - "DELETE /api/events/2 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:65504 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65504 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49200 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49200 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49212 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49212 - "OPTIONS /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "OPTIONS /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49212 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49210 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49212 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49208 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49216 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49216 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49342 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49392 - "GET /api/events HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/routes/events.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10956]
+INFO:     Started server process [11725]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/events.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11725]
+INFO:     Started server process [11726]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49462 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49462 - "OPTIONS /api/events/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49462 - "DELETE /api/events/2 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:49462 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49462 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49462 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49479 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49479 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49479 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49481 - "DELETE /api/events/2 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:49481 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49481 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49483 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49483 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49483 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49485 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49483 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49489 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49493 - "OPTIONS /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49496 - "OPTIONS /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49498 - "OPTIONS /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49499 - "OPTIONS /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49493 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49498 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49499 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49493 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49493 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49499 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49508 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49508 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49508 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "OPTIONS /api/events/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "PUT /api/events/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49516 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49520 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49514 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49522 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "OPTIONS /api/swap-request HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "POST /api/swap-request HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49524 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49526 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49526 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49530 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49526 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49532 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49532 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49548 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49548 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49548 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49556 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49554 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49560 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49572 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49574 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49572 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49574 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49580 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49580 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49587 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49588 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49587 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49592 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49596 - "OPTIONS /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49596 - "POST /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49598 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49596 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49602 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49602 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49615 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49617 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49615 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49621 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49621 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49615 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49617 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49621 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11726]
+INFO:     Started server process [11751]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11751]
+INFO:     Started server process [11752]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11752]
+INFO:     Started server process [11753]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11753]
+INFO:     Started server process [11755]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49778 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49779 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py', 'app/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11755]
+INFO:     Started server process [11759]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49831 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49831 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "OPTIONS /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49844 - "OPTIONS /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49844 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49844 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49850 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49850 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49850 - "PUT /api/events/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49850 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49857 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49858 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49857 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49862 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "OPTIONS /api/events/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "PUT /api/events/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49864 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49871 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49872 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49872 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49877 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49880 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "POST /api/swap-request HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49882 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49882 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49884 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49888 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11759]
+INFO:     Started server process [11776]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11776]
+INFO:     Started server process [11777]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49988 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49989 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'app/routes/swaps.py', 'app/schemas.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11777]
+INFO:     Started server process [11778]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:50030 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50032 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50030 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50036 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50036 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50030 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50032 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50036 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50040 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50040 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50044 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50040 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50044 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50048 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50044 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50056 - "OPTIONS /api/swap-response/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50056 - "POST /api/swap-response/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50058 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50056 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50056 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50058 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50062 - "DELETE /api/events/2 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:50064 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50066 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50070 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50070 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50066 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50066 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50076 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50076 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50076 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "DELETE /api/events/1 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:50082 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50092 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50092 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50092 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50108 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50108 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50171 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50175 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50175 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50171 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50171 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50171 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50175 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50187 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50188 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50187 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50193 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50196 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50196 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50198 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50196 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50203 - "OPTIONS /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50203 - "POST /api/events HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50203 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50209 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50211 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50209 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50215 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50219 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50225 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50227 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50225 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50231 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50231 - "OPTIONS /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50225 - "OPTIONS /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50227 - "OPTIONS /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50233 - "OPTIONS /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50227 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50233 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50225 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50227 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50235 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50237 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50237 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50242 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50245 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50251 - "OPTIONS /api/swap-request HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50251 - "POST /api/swap-request HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50251 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50253 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50257 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50261 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50265 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50265 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50265 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50271 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50273 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50271 - "GET /api/swappable-slots HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50277 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50305 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50307 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50311 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50305 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50313 - "OPTIONS /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50313 - "POST /api/swap-response/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50316 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50316 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50317 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50324 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /api/swap-requests/outgoing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50324 - "GET /api/swap-requests/incoming HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50324 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /api/events HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'init_database.py', 'app/auth.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11778]
+INFO:     Started server process [11845]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
